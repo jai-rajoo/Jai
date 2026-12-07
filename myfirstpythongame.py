@@ -9,5 +9,6 @@ while Run==True:
   pygame.draw.rect(screen, (255,0,0) ,player)
   for event in pygame.event.get():
     if event.type==pygame.QUIT:
-      Run =False
+      Run=False
+  pygame.display.update()
 pygame.quit()
